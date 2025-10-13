@@ -468,6 +468,33 @@ footer {
     margin-right: 0.5rem;
 }
 
+/* Legende unter Beer-Cards */
+.beer-legend {
+    max-width: 1200px;
+    margin: 2rem auto 0 auto;
+    background: var(--card-background);
+    border-radius: 10px;
+    padding: 1.5rem 2rem;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.3);
+}
+
+.beer-legend h3 {
+    color: var(--heading-color);
+    margin-bottom: 0.75rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    font-size: 1.2rem;
+}
+
+.beer-legend ul {
+    list-style: none;
+}
+
+.beer-legend li {
+    margin: 0.5rem 0;
+    color: var(--text-color);
+}
+
 .about-card {
     max-width: 800px;
     margin: 2rem auto;
